@@ -175,6 +175,43 @@ a {
     color: var(--white);
 }
 
+.brand-logo {
+    width: 58px;
+    height: 58px;
+    border-radius: 50%;
+    object-fit: cover;
+    flex-shrink: 0;
+    background: #001f4d;
+    box-shadow: 0 0 0 2px rgba(196, 154, 43, 0.85), 0 4px 12px rgba(0, 0, 0, 0.28);
+}
+
+.receipt-logo {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    background: #001f4d;
+    box-shadow: 0 0 0 2px var(--gold-500);
+}
+
+.footer-brand-row {
+    display: flex;
+    align-items: center;
+    gap: 0.85rem;
+    margin-bottom: 0.7rem;
+}
+
+.footer-logo {
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    object-fit: cover;
+    flex-shrink: 0;
+    background: #001f4d;
+    box-shadow: 0 0 0 1.5px rgba(196, 154, 43, 0.72);
+}
+
 .brand-crest {
     flex-shrink: 0;
 }
@@ -566,7 +603,9 @@ a {
 /* Process Strip */
 .steps-strip {
     background: var(--white);
+    border-top: 1px solid var(--slate-200);
     border-bottom: 1px solid var(--slate-200);
+    margin-top: 1.85rem;
 }
 
 .steps-grid {

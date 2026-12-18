@@ -67,15 +67,8 @@ function render_receipt_html(array $application): string
         <!-- Institutional Letterhead -->
         <header class="receipt-header">
             <div class="receipt-brand">
-                <div class="receipt-crest" aria-hidden="true">
-                    <svg viewBox="0 0 72 72" width="58" height="58" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M36 4 L64 14 V35 C64 51 52 63 36 68 C20 63 8 51 8 35 V14 Z" fill="#0B2239" stroke="#C49A2B" stroke-width="2.6"/>
-                        <path d="M36 10 L58 18 V35 C58 47.5 48.5 57.5 36 62 C23.5 57.5 14 47.5 14 35 V18 Z" fill="none" stroke="#C49A2B" stroke-width="1" opacity="0.65"/>
-                        <path d="M18 35 C18 25 26 19 36 19 C46 19 54 25 54 35" fill="none" stroke="#C49A2B" stroke-width="1.4" opacity="0.7"/>
-                        <text x="36" y="40" text-anchor="middle" fill="#FFFFFF" font-family="Merriweather, Georgia, serif" font-size="16" font-weight="900" letter-spacing="1.2">JIT</text>
-                        <line x1="21" y1="45" x2="51" y2="45" stroke="#C49A2B" stroke-width="1.6"/>
-                        <text x="36" y="54" text-anchor="middle" fill="#F0CF7D" font-family="Inter, Arial, sans-serif" font-size="7.2" font-weight="700" letter-spacing="1.4">EST. 2011</text>
-                    </svg>
+                <div class="receipt-crest">
+                    <img class="receipt-logo" src="assets/images/jgi-logo.png" alt="JGI — Jain Group of Institutions Logo" width="60" height="60">
                 </div>
                 <div>
                     <div class="receipt-trust"><?= e(INSTITUTION['trust']) ?></div>

@@ -412,6 +412,7 @@ function render_standalone_receipt_page(string $refId, string $receiptHtml): nev
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Acknowledgement Slip <?= e($refId) ?> | <?= e(INSTITUTION['name']) ?></title>
+        <link rel="icon" type="image/png" href="assets/images/jgi-logo.png">
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Merriweather:wght@700&family=JetBrains+Mono:wght@500;700&family=Caveat:wght@600&display=swap" rel="stylesheet">
@@ -421,13 +422,9 @@ function render_standalone_receipt_page(string $refId, string $receiptHtml): nev
         <header class="site-header no-print">
             <div class="container header-inner">
                 <a href="index.php" class="brand-link">
-                    <svg viewBox="0 0 72 72" width="46" height="46" aria-hidden="true">
-                        <path d="M36 4 L64 14 V35 C64 51 52 63 36 68 C20 63 8 51 8 35 V14 Z" fill="#0B2239" stroke="#C49A2B" stroke-width="2.6"/>
-                        <text x="36" y="40" text-anchor="middle" fill="#FFFFFF" font-family="Merriweather, Georgia, serif" font-size="16" font-weight="900">JIT</text>
-                        <line x1="21" y1="45" x2="51" y2="45" stroke="#C49A2B" stroke-width="1.6"/>
-                        <text x="36" y="54" text-anchor="middle" fill="#F0CF7D" font-family="Inter, Arial, sans-serif" font-size="7" font-weight="700">EST. 2011</text>
-                    </svg>
-                    <div>
+                    <img class="brand-logo" src="assets/images/jgi-logo.png" alt="JGI Logo" width="48" height="48">
+                    <div class="brand-text">
+                        <span class="brand-trust"><?= e(INSTITUTION['trust']) ?></span>
                         <span class="brand-name"><?= e(INSTITUTION['name']) ?></span>
                         <span class="brand-sub"><?= e(INSTITUTION['office']) ?></span>
                     </div>

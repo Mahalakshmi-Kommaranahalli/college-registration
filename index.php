@@ -13,7 +13,7 @@ $programsJson = json_encode(PROGRAMS_BY_LEVEL, JSON_UNESCAPED_UNICODE);
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Official Online Admission &amp; Academic Registration Portal — Jain Institute of Technology, Davanagere (JITD). NAAC A+ (CGPA 3.31), VTU Affiliated, AICTE Approved.">
     <title>Online Admission Portal | <?= e(INSTITUTION['name']) ?></title>
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 72 72'%3E%3Cpath d='M36 4 L64 14 V35 C64 51 52 63 36 68 C20 63 8 51 8 35 V14 Z' fill='%230B2239' stroke='%23C49A2B' stroke-width='3'/%3E%3Ctext x='36' y='41' text-anchor='middle' fill='%23FFFFFF' font-family='Georgia,serif' font-size='18' font-weight='bold'%3EJIT%3C/text%3E%3C/svg%3E">
+    <link rel="icon" type="image/png" href="assets/images/jgi-logo.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Merriweather:wght@700;900&family=JetBrains+Mono:wght@500;700&family=Caveat:wght@600&display=swap" rel="stylesheet">
@@ -43,14 +43,7 @@ $programsJson = json_encode(PROGRAMS_BY_LEVEL, JSON_UNESCAPED_UNICODE);
     <header class="site-header no-print">
         <div class="container header-inner">
             <a href="index.php" class="brand-link">
-                <svg class="brand-crest" viewBox="0 0 72 72" width="58" height="58" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-                    <path d="M36 4 L64 14 V35 C64 51 52 63 36 68 C20 63 8 51 8 35 V14 Z" fill="#0B2239" stroke="#C49A2B" stroke-width="2.6"/>
-                    <path d="M36 10 L58 18 V35 C58 47.5 48.5 57.5 36 62 C23.5 57.5 14 47.5 14 35 V18 Z" fill="none" stroke="#C49A2B" stroke-width="1" opacity="0.65"/>
-                    <path d="M18 35 C18 25 26 19 36 19 C46 19 54 25 54 35" fill="none" stroke="#C49A2B" stroke-width="1.4" opacity="0.7"/>
-                    <text x="36" y="40" text-anchor="middle" fill="#FFFFFF" font-family="Merriweather, Georgia, serif" font-size="16" font-weight="900" letter-spacing="1.2">JIT</text>
-                    <line x1="21" y1="45" x2="51" y2="45" stroke="#C49A2B" stroke-width="1.6"/>
-                    <text x="36" y="54" text-anchor="middle" fill="#F0CF7D" font-family="Inter, Arial, sans-serif" font-size="7.2" font-weight="700" letter-spacing="1.4">EST. 2011</text>
-                </svg>
+                <img class="brand-logo" src="assets/images/jgi-logo.png" alt="JGI — Jain Group of Institutions Logo" width="58" height="58">
                 <div class="brand-text">
                     <span class="brand-trust"><?= e(INSTITUTION['trust']) ?></span>
                     <span class="brand-name"><?= e(INSTITUTION['name']) ?></span>
@@ -207,6 +200,40 @@ $programsJson = json_encode(PROGRAMS_BY_LEVEL, JSON_UNESCAPED_UNICODE);
                     </ul>
                     <button type="button" class="btn btn-secondary btn-sm btn-select-level" data-level="Doctoral (Ph.D. — VTU Research Centre)">Apply for Ph.D. &rarr;</button>
                 </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4-Step Official Application Workflow -->
+    <section class="steps-strip no-print" aria-label="Application Process Steps">
+        <div class="container steps-grid">
+            <div class="step-item">
+                <span class="step-num">01</span>
+                <div>
+                    <strong>Personal &amp; Contact</strong>
+                    <span>Identity, DOB &amp; addresses</span>
+                </div>
+            </div>
+            <div class="step-item">
+                <span class="step-num">02</span>
+                <div>
+                    <strong>Guardian &amp; Academics</strong>
+                    <span>Parents, PUC/Diploma scores</span>
+                </div>
+            </div>
+            <div class="step-item">
+                <span class="step-num">03</span>
+                <div>
+                    <strong>Program &amp; Quota</strong>
+                    <span>Branch, KCET/PGCET &amp; review</span>
+                </div>
+            </div>
+            <div class="step-item">
+                <span class="step-num">04</span>
+                <div>
+                    <strong>Official Slip</strong>
+                    <span>Instant formatted print / PDF</span>
+                </div>
             </div>
         </div>
     </section>
@@ -704,8 +731,13 @@ $programsJson = json_encode(PROGRAMS_BY_LEVEL, JSON_UNESCAPED_UNICODE);
     <footer class="site-footer no-print">
         <div class="container footer-grid">
             <div>
-                <div class="footer-trust"><?= e(INSTITUTION['trust']) ?></div>
-                <div class="footer-brand"><?= e(INSTITUTION['name']) ?></div>
+                <div class="footer-brand-row">
+                    <img class="footer-logo" src="assets/images/jgi-logo.png" alt="JGI Logo" width="46" height="46">
+                    <div>
+                        <div class="footer-trust"><?= e(INSTITUTION['trust']) ?></div>
+                        <div class="footer-brand"><?= e(INSTITUTION['name']) ?></div>
+                    </div>
+                </div>
                 <p><?= e(INSTITUTION['address']) ?></p>
                 <p class="footer-accred"><?= e(INSTITUTION['accreditation']) ?></p>
                 <p class="footer-accred"><?= e(INSTITUTION['affiliation']) ?></p>
