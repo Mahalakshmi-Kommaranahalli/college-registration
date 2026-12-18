@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: jitd-registration-portal
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /health.php
+    envVars:
+      - key: PORT
+        value: 8080
